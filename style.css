@@ -1,0 +1,48 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+
+}
+.slider{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.slider-container{
+    height: 450px;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 15px;
+}
+.card img{
+    width: 400px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+p{
+    font-weight: bold;
+    padding: 10px;
+}
+.buttons{
+    margin-top: 20px;
+}
+.buttons button{
+    border: none;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 25px;
+    margin:5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+}
+button:active{
+    box-shadow:2px 2px 5px black;
+}
+
